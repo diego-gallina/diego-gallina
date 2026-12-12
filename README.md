@@ -8,7 +8,7 @@ Undergraduate in Economics & Business Administration — Fucape Business School
 Business Development Specialist @ Wisers Information Limited (Hong Kong)
 President @ Fucape Jr.
 
-📍 Vitória, ES, Brazil
+📍 Vitória, ES, Brazil · [dgo.fi](https://dgo.fi)
 
 </div>
 
@@ -24,7 +24,7 @@ The rest of my time goes to business development at Wisers — market intelligen
 
 ## Research
 
-### [Benevente](https://github.com/diegogallina1/benevente) — reproducible factor investing on the Brazilian market
+### [Benevente](https://github.com/diego-gallina/benevente) — reproducible factor investing on the Brazilian market
 
 A pre-registered multifactor portfolio study on B3 (quality, value, momentum), built so that the methodology can be audited and the result can fail. `Python` · [benevente.dgo.fi](https://benevente.dgo.fi)
 
@@ -37,7 +37,7 @@ A pre-registered multifactor portfolio study on B3 (quality, value, momentum), b
 **Inference under multiple testing**
 
 - **73 trials audited** with deflated Sharpe ratio and probability of backtest overfitting. The published rule's raw Sharpe does not survive the correction, and the repository says so.
-- **Seven hypotheses tested and rejected are published in the same detail as the positive results** — including the one that mattered most: widening the configuration search from 36 to 256 candidates, with identical inputs, code and window, made the system *worse* (CAGR 15.31% → 12.68%; deflated Sharpe 0.957 → 0.777, below significance). With ten annual observations you cannot rank 256 candidates. The search was retired and replaced by a configuration **declared and frozen in advance with a public hash**.
+- **Eight hypotheses tested and rejected are published in the same detail as the positive results** — including the one that mattered most: widening the configuration search from 36 to 256 candidates, with identical inputs, code and window, made the system *worse* (CAGR 15.31% → 12.68%; deflated Sharpe 0.957 → 0.777, below significance). With ten annual observations you cannot rank 256 candidates. The search was retired and replaced by a configuration **declared and frozen in advance with a public hash**.
 - A 2026 self-audit found seven methodology defects. Every one of them had biased the results in the flattering direction — a benchmark that was accidentally the strategy itself, solvency metrics that were always null, a fixed 15bp cost assumption. All seven are documented in the README with their effect and their fix.
 
 **What it does not claim**
@@ -48,7 +48,7 @@ Two papers written up from the work: Fucape BTech 2026 and IEEE CIFEr 2027, with
 
 <br>
 
-### [SantaTeresa-Microclima-Lab](https://github.com/diegogallina1/SantaTeresa-Microclima-Lab) — microclimate analysis of Santa Teresa (ES)
+### [SantaTeresa-Microclima-Lab](https://github.com/diego-gallina/SantaTeresa-Microclima-Lab) — microclimate analysis of Santa Teresa (ES)
 
 Climatology of a mountain valley in Espírito Santo, built from INMET/INCAPER historical series: temperature extremes, which month rainfall actually concentrates in, whether the microclimate is drying over time, and a logistic rainfall predictor. Hourly station data with the INMET format handled at ingestion — `-9999` missing codes, UTC conversion, and column names that change from year to year. `Python` `Jupyter` — in progress.
 
@@ -56,7 +56,9 @@ Climatology of a mountain valley in Espírito Santo, built from INMET/INCAPER hi
 
 ## Other public work
 
-**[painel-criticos](https://github.com/diegogallina1/painel-criticos)** — four synthetic readers with distinct evaluation criteria critique a text (paper, thesis, valuation, CV), returning a score, the specific passages that bothered each one, and a revision. Next.js, Claude/Gemini API, Redis rate limiting, MIT. Live at [painel.dgo.fi](https://painel.dgo.fi).
+**[painel-criticos](https://github.com/diego-gallina/painel-criticos)** — four synthetic readers with distinct evaluation criteria critique a text (paper, thesis, valuation, CV), returning a score, the specific passages that bothered each one, and a revision. Next.js, Claude/Gemini API, Redis rate limiting, MIT. Live at [painel.dgo.fi](https://painel.dgo.fi).
+
+**[deixa](https://github.com/diego-gallina/deixa)** — local-first Portuguese meeting assistant for Windows. Captures microphone and call audio separately, transcribes locally with Whisper (`large-v3-turbo` / `small` INT8 on CPU, benchmarked on FLEURS PT-BR), and uses Qwen3 8B via Ollama with local document indexing (PDF, DOCX, XLSX, CSV, TXT, Markdown) to suggest short responses with clickable source citations. `Python` `Ollama` `Whisper` `SQLite`
 
 <br>
 
@@ -121,6 +123,6 @@ IBM AI Engineering Professional Certificate · CEAV Virtual Asset Specialist · 
 
 <div align="center">
 
-<sub>DGO Foresight & Intel · AI, automation and advisory</sub>
+<sub>[DGO Foresight & Intel](https://dgo.fi) · market intelligence and applied research</sub>
 
 </div>
